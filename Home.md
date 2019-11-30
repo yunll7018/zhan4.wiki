@@ -6,7 +6,7 @@
 
 ### 方法1：如果网址打不开，请多尝试几个
 
-### http://www.se8882.com/
+### http://www.se8883.com/
 ### http://www.aibiav3.com/
 
 
